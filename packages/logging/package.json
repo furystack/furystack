@@ -1,6 +1,6 @@
 {
   "name": "@furystack/logging",
-  "version": "9.0.5",
+  "version": "9.0.6",
   "description": "Logging API for FuryStack package",
   "type": "module",
   "scripts": {

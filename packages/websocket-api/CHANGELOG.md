@@ -1,5 +1,11 @@
 # Changelog
 
+## [14.1.5] - 2026-12-23
+
+### ⬆️ Dependencies
+
+- Updated dependencies
+
 ## [14.1.4] - 2026-11-14
 
 ### ⬆️ Dependencies

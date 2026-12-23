@@ -1,6 +1,6 @@
 {
   "name": "@furystack/inject",
-  "version": "13.0.5",
+  "version": "13.0.6",
   "description": "Dependency Injection framework for FuryStack",
   "type": "module",
   "scripts": {
