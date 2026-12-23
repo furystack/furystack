@@ -1437,8 +1437,8 @@ __metadata:
   dependencies:
     "@types/node": "npm:^26.6.12"
     "@yarnpkg/builder": "npm:^4.2.4"
-    "@yarnpkg/cli": "npm:^4.18.0"
-    "@yarnpkg/core": "npm:^4.9.1"
+    "@yarnpkg/cli": "npm:^4.19.0"
+    "@yarnpkg/core": "npm:^4.9.3"
     "@yarnpkg/fslib": "npm:^3.1.5"
     clipanion: "npm:^4.0.0-rc.4"
     typescript: "npm:^7.1.2"
@@ -3008,7 +3008,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yarnpkg/cli@npm:^4.18.0":
+"@yarnpkg/cli@npm:^4.18.0, @yarnpkg/cli@npm:^4.19.0":
   version: 4.19.0
   resolution: "@yarnpkg/cli@npm:4.19.0"
   dependencies:
