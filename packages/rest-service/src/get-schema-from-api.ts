@@ -61,7 +61,7 @@ export const getSchemaFromApi = <T extends RestApiImplementation<RestApi>>({
     if (!endpoints[methodKey]) {
       endpoints[methodKey] = {}
     }
-     
+
     Object.entries(endpointList as Record<string, RequestAction<{ result: unknown }>>).forEach(
       ([url, requestAction]) => {
         if (method && url && requestAction) {

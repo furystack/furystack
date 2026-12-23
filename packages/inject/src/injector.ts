@@ -203,7 +203,7 @@ export class Injector implements AsyncDisposable {
       // Normalise synchronous errors (e.g. a disposed injector or an async
       // factory that sync-throws before returning a promise) into a rejected
       // promise so callers can always rely on `.rejects` / `.catch`.
-       
+
       return Promise.reject(error as Error)
     }
   }
