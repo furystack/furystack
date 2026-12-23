@@ -44,8 +44,8 @@
   },
   "homepage": "https://github.com/furystack/furystack",
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@furystack/cache": "workspace:^",
@@ -53,7 +53,7 @@
     "@furystack/inject": "workspace:^",
     "@furystack/shades": "workspace:^",
     "@furystack/utils": "workspace:^",
-    "path-to-regexp": "^9.0.0"
+    "path-to-regexp": "^9.0.1"
   },
   "engines": {
     "node": ">=24.0.0"
